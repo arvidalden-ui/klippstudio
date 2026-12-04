@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Så hanterar Klippstudio YouTube-data och kanalbehörigheter.">
+  <title>Integritetspolicy – Klippstudio</title>
+  <link rel="stylesheet" href="studio.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./">Klippstudio</a>
+    <nav aria-label="Information"><a href="integritet.html" aria-current="page">Integritetspolicy</a><a href="villkor.html">Användningsvillkor</a></nav>
+  </header>
+  <main>
+    <h1>Integritetspolicy</h1>
+    <p class="intro">Den här policyn beskriver hur det lokala Windows-programmet Klippstudio använder YouTube API Services.</p>
+    <section aria-labelledby="uppgifter">
+      <h2 id="uppgifter">Uppgifter som Klippstudio använder</h2>
+      <p>Klippstudio hämtar kanalens ID och namn för att visa och kontrollera vilken kanal som är ansluten. När du lägger ett klipp i publiceringskön skickar Klippstudio videofilen, videons titel och övriga uppladdningsuppgifter till YouTube. För uppföljning hämtar programmet videons ID, länk, bearbetningsstatus och tillgänglig statistik som antal visningar.</p>
+    </section>
+    <section aria-labelledby="lagring">
+      <h2 id="lagring">Lokal lagring och överföring</h2>
+      <p>Kanaluppgifter, köposter och statistik sparas i Klippstudios lokala databas eller i dina lokala rapporter. OAuth-token och uppgifter för att återuppta en påbörjad uppladdning krypteras med Windows dataskydd för ditt användarkonto. Programmet använder token för kanalåtkomst och kan förnya åtkomsten i bakgrunden. Google hanterar din inloggning och behandlar de uppgifter som skickas till YouTube enligt <a href="https://policies.google.com/privacy?hl=sv">Googles integritetspolicy</a>.</p>
+      <p>GitHub Pages tillhandahåller den här informationssidan och kan logga besökares IP-adresser för säkerhet i enlighet med <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHubs integritetspolicy</a>.</p>
+    </section>
+    <section aria-labelledby="kontroll">
+      <h2 id="kontroll">Återkalla åtkomst och begär radering</h2>
+      <p>Du kan återkalla Klippstudios åtkomst i <a href="https://myaccount.google.com/permissions">säkerhetsinställningarna för ditt Google-konto</a>. För att begära radering av lokalt sparade YouTube-uppgifter eller ställa en integritetsfråga kan du använda utvecklarens supportadress som visas för Klippstudio i Googles OAuth-dialog. Ange vilken kanal det gäller.</p>
+      <p>Videor som redan finns på YouTube hanteras i <a href="https://studio.youtube.com/">YouTube Studio</a>. Radering av lokala uppgifter påverkar inte videorna på YouTube.</p>
+    </section>
+  </main>
+</body>
+</html>
